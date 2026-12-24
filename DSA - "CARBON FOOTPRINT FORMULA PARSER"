@@ -1,8 +1,4 @@
-"CARBON FOOTPRINT FORMULA PARSER"
-CODE:
-
 #include <stdio.h>
-
 #define MAX 100
 
 /* Stack Precedence Function */
